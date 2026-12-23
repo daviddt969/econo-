@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Infos | Écono +</title>
+    <meta name="description" content="Livraison, cueillette, retours et paiement chez Écono +." />
+    <link rel="icon" href="images/favicon.svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Produits et réglages. Le ?v= évite qu'un vieux prix reste en mémoire cache. -->
+    <script>
+      document.write('<script src="donnees/boutique.js?v=' + Date.now() + '"><\/script>');
+    </script>
+    <script>
+      document.documentElement.dataset.palette = BOUTIQUE.palette;
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="index.html"
+        >Écono
+        <svg viewBox="0 0 30 30" role="img" aria-label="plus">
+          <path d="M11 2h8v9h9v8h-9v9h-8v-9H2v-8h9z" /></svg
+      ></a>
+      <nav aria-label="Menu principal">
+        <a href="index.html">Accueil</a><a href="catalogue.html">Catalogue</a
+        ><a href="infos.html" aria-current="page">Infos</a><a href="contact.html">Contact</a>
+      </nav>
+      <button id="ouvrir" aria-label="Ouvrir le panier">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M3 9h18l-2 11H5zM8 9l3-6M16 9l-3-6" /></svg
+        >Panier <span id="nb">0</span>
+      </button>
+    </header>
+    <main>
+      <section class="band" id="infos">
+        <div>
+          <h1 class="titre">Bon à savoir avant d’acheter</h1>
+          <img src="images/serviettes.svg" alt="" />
+        </div>
+        <div>
+          <details open>
+            <summary>Livraison</summary>
+            <p><span data-livraison></span> Comptez de 2 à 5 jours ouvrables.</p>
+          </details>
+          <details>
+            <summary>Cueillette en magasin</summary>
+            <p>
+              Commandez en ligne et passez chercher vos articles au comptoir. C’est gratuit ; on vous écrit
+              quand c’est prêt.
+            </p>
+          </details>
+          <details>
+            <summary>Échanges et remboursements</summary>
+            <p>
+              Rapportez un article non utilisé dans les 30 jours, avec la facture, pour un échange ou un
+              remboursement.
+            </p>
+          </details>
+          <details>
+            <summary>Modes de paiement</summary>
+            <p>Crédit et débit en ligne ; crédit, débit et comptant en magasin.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="band">
+      <div class="lettre">
+        <div>
+          <h2>Nos nouveautés par courriel</h2>
+          <p>Un message par semaine, avec les nouveaux arrivages.</p>
+        </div>
+        <form id="infolettre">
+          <label for="courriel">Votre courriel</label>
+          <div>
+            <input id="courriel" type="email" required placeholder="nom@exemple.ca" /><button class="btn">
+              S’inscrire
+            </button>
+          </div>
+          <p id="merci" role="status"></p>
+        </form>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>Le magasin</h3>
+          <p>123, rue Principale<br />Votre ville (Québec)<br />418 555-0123<br />bonjour@exemple.ca</p>
+        </div>
+        <div>
+          <h3>Heures d’ouverture</h3>
+          <p>
+            Lundi au mercredi : 9 h à 18 h<br />Jeudi et vendredi : 9 h à 21 h<br />Samedi et dimanche : 9 h à
+            17 h
+          </p>
+        </div>
+        <div>
+          <h3>Le site</h3>
+          <a href="index.html#rayons">Rayons</a><a href="catalogue.html">Catalogue</a
+          ><a href="infos.html">Livraison et retours</a>
+        </div>
+      </div>
+      <p class="bas">© <span id="an">2026</span> Écono +</p>
+    </footer>
+    <script src="js/panier.js"></script>
+    <script src="js/formulaires.js"></script>
+  </body>
+</html>

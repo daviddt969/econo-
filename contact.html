@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact | Écono +</title>
+    <meta name="description" content="Adresse, heures et formulaire de contact du magasin Écono +." />
+    <link rel="icon" href="images/favicon.svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Produits et réglages. Le ?v= évite qu'un vieux prix reste en mémoire cache. -->
+    <script>
+      document.write('<script src="donnees/boutique.js?v=' + Date.now() + '"><\/script>');
+    </script>
+    <script>
+      document.documentElement.dataset.palette = BOUTIQUE.palette;
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="index.html"
+        >Écono
+        <svg viewBox="0 0 30 30" role="img" aria-label="plus">
+          <path d="M11 2h8v9h9v8h-9v9h-8v-9H2v-8h9z" /></svg
+      ></a>
+      <nav aria-label="Menu principal">
+        <a href="index.html">Accueil</a><a href="catalogue.html">Catalogue</a><a href="infos.html">Infos</a
+        ><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <button id="ouvrir" aria-label="Ouvrir le panier">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M3 9h18l-2 11H5zM8 9l3-6M16 9l-3-6" /></svg
+        >Panier <span id="nb">0</span>
+      </button>
+    </header>
+    <main>
+      <section class="band" id="contact">
+        <div>
+          <h1 class="titre">Passez nous voir ou écrivez-nous</h1>
+          <h2>Adresse</h2>
+          <p>123, rue Principale<br />Votre ville (Québec)</p>
+          <h2>Téléphone et courriel</h2>
+          <p>418 555-0123<br />bonjour@exemple.ca</p>
+          <h2>Heures d’ouverture</h2>
+          <p>
+            Lundi au mercredi : 9 h à 18 h<br />Jeudi et vendredi : 9 h à 21 h<br />Samedi et dimanche : 9 h à
+            17 h
+          </p>
+        </div>
+        <form id="formcontact">
+          <label for="nom">Votre nom<input id="nom" name="nom" required autocomplete="name" /></label>
+          <label for="mail"
+            >Votre courriel<input id="mail" name="courriel" type="email" required autocomplete="email"
+          /></label>
+          <label for="message">Votre message<textarea id="message" name="message" required></textarea></label>
+          <button class="btn">Envoyer le message</button>
+          <p id="recu" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="band">
+      <div class="lettre">
+        <div>
+          <h2>Nos nouveautés par courriel</h2>
+          <p>Un message par semaine, avec les nouveaux arrivages.</p>
+        </div>
+        <form id="infolettre">
+          <label for="courriel">Votre courriel</label>
+          <div>
+            <input id="courriel" type="email" required placeholder="nom@exemple.ca" /><button class="btn">
+              S’inscrire
+            </button>
+          </div>
+          <p id="merci" role="status"></p>
+        </form>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>Le magasin</h3>
+          <p>123, rue Principale<br />Votre ville (Québec)<br />418 555-0123<br />bonjour@exemple.ca</p>
+        </div>
+        <div>
+          <h3>Heures d’ouverture</h3>
+          <p>
+            Lundi au mercredi : 9 h à 18 h<br />Jeudi et vendredi : 9 h à 21 h<br />Samedi et dimanche : 9 h à
+            17 h
+          </p>
+        </div>
+        <div>
+          <h3>Le site</h3>
+          <a href="index.html#rayons">Rayons</a><a href="catalogue.html">Catalogue</a
+          ><a href="infos.html">Livraison et retours</a>
+        </div>
+      </div>
+      <p class="bas">© <span id="an">2026</span> Écono +</p>
+    </footer>
+    <script src="js/panier.js"></script>
+    <script src="js/formulaires.js"></script>
+  </body>
+</html>

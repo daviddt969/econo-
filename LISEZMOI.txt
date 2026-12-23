@@ -1,0 +1,23 @@
+ÉCONO + : INSTALLATION
+
+Il faut Apache avec PHP 8.1 ou plus. Aucune base de données.
+
+1. Copiez le contenu du dossier dans la racine du site, par exemple /var/www/econo-plus
+2. Installez les modules PHP pour les photos et les accents :
+     sudo apt install php-gd php-mbstring
+3. Donnez à PHP le droit d'écrire dans deux dossiers :
+     sudo chown -R www-data:www-data donnees images/produits
+4. Ouvrez tout de suite https://votre-site/admin/ et créez le mot de passe.
+   La première personne qui ouvre cette page choisit le mot de passe : ne laissez pas
+   le site en ligne sans l'avoir fait.
+5. Servez le site en HTTPS, pour que le mot de passe ne circule pas en clair.
+
+MOT DE PASSE OUBLIÉ
+  Supprimez donnees/motdepasse.php, puis retournez à /admin/ pour en créer un autre.
+
+REVENIR EN ARRIÈRE
+  Les 20 dernières versions sont dans donnees/sauvegardes/. Recopiez-en une
+  par-dessus donnees/boutique.js.
+
+MISE À JOUR DU SITE
+  Ne remplacez jamais donnees/ ni images/produits/ : ce sont les produits de la cliente.

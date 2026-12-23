@@ -1,0 +1,1 @@
+<?php return '$2y$12$bSXY8OHHkBL5ubF65DwxMOTAHEb96iypoZSEt5VU4y3.DpOG3aaMK';
